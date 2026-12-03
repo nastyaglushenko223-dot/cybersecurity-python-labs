@@ -1,0 +1,32 @@
+[project]
+name = "cybersecurity-python-labs"
+version = "0.1.0"
+description = "Лабораторні роботи з Python у контексті кібербезпеки"
+requires-python = ">=3.10"
+
+[tool.ruff]
+# PEP-8: не більше 79 символів у рядку
+line-length = 79
+target-version = "py310"
+
+[tool.ruff.lint]
+select = [
+    "E",    # pycodestyle (помилки)
+    "W",    # pycodestyle (попередження)
+    "F",    # pyflakes
+    "I",    # isort (порядок імпортів)
+    "N",    # pep8-naming
+    "B",    # flake8-bugbear
+    "UP",   # pyupgrade
+    "SIM",  # flake8-simplify
+]
+# UP024: методичка вимагає явно обробляти IOError (аліас OSError)
+ignore = ["UP024"]
+
+[tool.ruff.lint.pycodestyle]
+# PEP-8: 72 символи для docstring/коментарів
+max-doc-length = 72
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"

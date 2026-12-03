@@ -216,3 +216,25 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ===== Cybersecurity Python Labs =====
+# Віртуальне середовище (явно, з будь-якою назвою теки)
+.venv/
+venv/
+
+# Кеш та звіти Ruff
+.ruff_cache/
+ruff-report.*
+ruff_report.*
+
+# Динамічно згенеровані бази даних та журнали (містять хеші паролів і логи)
+labs/**/data/
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE / ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
