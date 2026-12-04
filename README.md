@@ -20,6 +20,15 @@
 створюються під час запуску й не потрапляють у репозиторій
 (див. `.gitignore`).
 
+## Лабораторна робота №2 — Консольні утиліти (варіант 2: FIM)
+
+Детальна інструкція: [`labs/lab02/README.md`](labs/lab02/README.md).
+
+```bash
+python -m labs.lab02.main demo
+python -m labs.lab02.main analyze --mode check
+```
+
 ## Запуск
 
 ```bash

@@ -228,7 +228,11 @@ ruff-report.*
 ruff_report.*
 
 # Динамічно згенеровані бази даних та журнали (містять хеші паролів і логи)
-labs/**/data/
+# ЛР №1: users.csv та log.json створюються під час запуску
+labs/lab01/data/
+# ЛР №2: вхідні дані data_v02/ комітяться, згенеровані файли — ні
+labs/lab02/data/*.log
+labs/lab02/data/baseline_*.json
 *.db
 *.sqlite
 *.sqlite3
